@@ -1,5 +1,3 @@
-# sales-insights-powerbi-project
-Sales Insights Dashboard built using Power BI.  Includes data cleaning, DAX measures, and interactive KPI analysis.
 # 📊 Sales Insights Data Analysis Project (Power BI)
 
 ## 📌 Project Overview
@@ -90,7 +88,7 @@ This dashboard enables:
 ---
 
 ## 📷 Dashboard Preview
-(Add your screenshots here)
+<img width="1838" height="1063" alt="image" src="https://github.com/user-attachments/assets/a82e34cf-9055-4ba4-b0b4-edd634b88be8" />
 
 ---
 
@@ -109,4 +107,3 @@ Successfully built a fully interactive Power BI dashboard simulating a real-worl
 ## 👤 Author
 Vikash Sahu  
 Aspiring Data Analyst | Skilled in Power BI, SQL, and Data Analysis
-<img width="1838" height="1063" alt="image" src="https://github.com/user-attachments/assets/a82e34cf-9055-4ba4-b0b4-edd634b88be8" />
